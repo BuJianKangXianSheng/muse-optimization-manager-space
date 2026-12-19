@@ -1,0 +1,5 @@
+name: "muse_optimization_manager_space"
+title: "MUSE优化管理空间"
+description: "Build a MUSE优化管理空间 space that shows the user impression, saved memory, all memory files, loaded skills with Chinese explanations, and persona files, all editable with save-and-sync back to the real Muse files. Use when the user asks to install, rebuild, or open this management space."
+category: "Work and knowledge"
+include_in_prompt: true
